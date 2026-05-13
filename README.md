@@ -1,4 +1,4 @@
-# Cloak Backend 🚀
+# Cloak Backend
 
 The infrastructure layer for the Cloak protocol, providing transaction relaying and ledger indexing.
 
